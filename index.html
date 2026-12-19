@@ -136,6 +136,7 @@ ul{list-style:none}
 .item[hidden]{display:none}
 .tile{position:relative;aspect-ratio:1/.86;border-radius:16px;overflow:hidden;background:radial-gradient(60% 60% at 50% 60%,rgba(47,140,255,.3),transparent 72%),linear-gradient(180deg,#0B1736,#091128)}
 .tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1s var(--ease)}
+.tile.image-fallback{background:linear-gradient(135deg,#10264f,#176b8a 55%,#35b9bb)}
 .tile::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,11,27,.25),transparent 30%,transparent 65%,rgba(6,11,27,.35));pointer-events:none}
 .item:hover .tile img{transform:scale(1.07)}
 .cat{position:absolute;top:.7rem;inset-inline-start:.7rem;z-index:2;padding:.1rem .7rem;border-radius:999px;font-size:.7rem;font-weight:800;background:rgba(6,11,27,.7);border:1px solid var(--line);color:#c9d6f2}
@@ -323,47 +324,47 @@ footer{background:#040815;color:var(--muted);padding:1.8rem 0 2.2rem;font-size:.
 
     <div class="grid" id="grid">
       <article class="item reveal" data-c="coffee">
-        <div class="tile"><span class="cat">قهوه</span><img loading="lazy" decoding="async" width="900" height="774" src="https://images.unsplash.com/photo-1755284489379-e32c84a185ec?auto=format&fit=crop&w=900&q=75" alt="فنجان اسپرسو"></div>
+        <div class="tile"><span class="cat">قهوه</span><img loading="eager" decoding="async" width="900" height="774" src="https://www.roastycoffee.com/wp-content/uploads/emre-gencer-364602-unsplash-1.jpg" alt="فنجان اسپرسو"></div>
         <h3>اسپرسو <small class="ltr">ESPRESSO</small></h3>
         <p>شات غلیظ و خوش‌عطر با کرمای طلایی؛ شروعی تمیز برای یه روز پرانرژی.</p>
       </article>
       <article class="item reveal" data-c="coffee" style="--d:.06s">
-        <div class="tile"><span class="cat">قهوه</span><img loading="lazy" decoding="async" width="900" height="774" src="https://images.unsplash.com/photo-1468768649734-ddebcf0b0bc4?auto=format&fit=crop&w=900&q=75" alt="فنجان قهوه آمریکانو"></div>
+        <div class="tile"><span class="cat">قهوه</span><img loading="eager" decoding="async" width="900" height="774" src="https://cdn.shopify.com/s/files/1/0660/8571/6215/files/Americano_Coffee_Benefits.jpg?v=1686249852" alt="فنجان قهوه آمریکانو"></div>
         <h3>آمریکانو <small class="ltr">AMERICANO</small></h3>
         <p>اسپرسوی نرم و روان با آب داغ؛ سبک، خوش‌طعم و مناسب مزه‌مزه کردن.</p>
       </article>
       <article class="item reveal" data-c="coffee" style="--d:.12s">
-        <div class="tile"><span class="cat">قهوه</span><img loading="lazy" decoding="async" width="900" height="774" src="https://images.unsplash.com/photo-1788894499347-6a481bfaf878?auto=format&fit=crop&w=900&q=75" alt="فنجان لاته با طرح روی فوم"></div>
+        <div class="tile"><span class="cat">قهوه</span><img loading="eager" decoding="async" width="900" height="774" src="https://i0.wp.com/www.stephaniefox.co.uk/wp-content/uploads/2024/01/IMG_0024.jpeg?ssl=1" alt="فنجان لاته با طرح روی فوم"></div>
         <h3>لاته <small class="ltr">LATTE</small></h3>
         <p>قهوه‌ی ابریشمی با شیر بخارداده؛ نرم، گرم و دلنشین.</p>
       </article>
       <article class="item reveal" data-c="coffee">
-        <div class="tile"><span class="cat">قهوه سرد</span><img loading="lazy" decoding="async" width="900" height="774" src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=900&q=75" alt="آیس لاته با یخ"></div>
+        <div class="tile"><span class="cat">قهوه سرد</span><img loading="eager" decoding="async" width="900" height="774" src="https://images.deliveryhero.io/image/fd-ph/LH/srqq-listing.jpg" alt="آیس لاته با یخ"></div>
         <h3>آیس لاته <small class="ltr">ICED LATTE</small></h3>
         <p>اسپرسو و شیر سرد روی یخ؛ خنک، ملایم و تازه.</p>
       </article>
       <article class="item reveal" data-c="juice" style="--d:.06s">
-        <div class="tile"><span class="cat">نوشیدنی تازه</span><img loading="lazy" decoding="async" width="900" height="774" src="https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=900&q=75" alt="لیوان آب پرتقال طبیعی"></div>
+        <div class="tile"><span class="cat">نوشیدنی تازه</span><img loading="eager" decoding="async" width="900" height="774" src="https://tourismmedia.italia.it/is/image/mitur/20240529082312_bistro-le-coccinelle-bar-caffetteria-tavola-calda_5_1489678308?fit=constrain%2C1&fmt=webp&hei=500&wid=850" alt="لیوان آب پرتقال طبیعی"></div>
         <h3>آب پرتقال طبیعی <small class="ltr">FRESH ORANGE</small></h3>
         <p>پرتقال‌های تازه‌ی فشرده‌شده؛ یه جرعه آفتاب توی لیوان.</p>
       </article>
       <article class="item reveal" data-c="juice" style="--d:.12s">
-        <div class="tile"><span class="cat">نوشیدنی تازه</span><img loading="lazy" decoding="async" width="900" height="774" src="https://images.unsplash.com/photo-1573624658129-3f7856192f19?auto=format&fit=crop&w=900&q=75" alt="لیموناد با یخ و لیمو"></div>
+        <div class="tile"><span class="cat">نوشیدنی تازه</span><img loading="eager" decoding="async" width="900" height="774" src="https://shackmenuprices.com/images/drinks/lemonade.webp" alt="لیموناد با یخ و لیمو"></div>
         <h3>لیموناد تازه <small class="ltr">LEMONADE</small></h3>
         <p>لیمو، یخ و کلی طراوت؛ ترش و شیرین به اندازه‌ی حال خوب.</p>
       </article>
       <article class="item reveal" data-c="juice" style="--d:.06s">
-        <div class="tile"><span class="cat">نوشیدنی تازه</span><img loading="lazy" decoding="async" width="900" height="774" src="https://images.unsplash.com/photo-1683166263544-e754e85c3e7c?auto=format&fit=crop&w=900&q=75" alt="لیوان آب هندوانه کنار برش هندوانه"></div>
+        <div class="tile"><span class="cat">نوشیدنی تازه</span><img loading="eager" decoding="async" width="900" height="774" src="https://cdn.shopify.com/s/files/1/0532/7827/7815/files/0640_16x9_ca5bd9e0-0e48-4008-8541-c3d3c813a152_1400x.jpg?v=1619692144" alt="لیوان آب هندوانه کنار برش هندوانه"></div>
         <h3>آب هندوانه <small class="ltr">WATERMELON</small></h3>
         <p>هندوانه‌ی سرد و آبدار؛ شیرین، خنک و پر از طراوت.</p>
       </article>
       <article class="item reveal" data-c="juice" style="--d:.12s">
-        <div class="tile"><span class="cat">نوشیدنی تازه</span><img loading="lazy" decoding="async" width="900" height="774" src="https://images.unsplash.com/photo-1571575173700-afb9492e6a50?auto=format&fit=crop&w=900&q=75" alt="طالبی برش‌خورده"></div>
+        <div class="tile"><span class="cat">نوشیدنی تازه</span><img loading="eager" decoding="async" width="900" height="774" src="https://d3s8tbcesxr4jm.cloudfront.net/recipe-images/v4/cantaloupe-smoothie/7_medium.jpg" alt="طالبی برش‌خورده"></div>
         <h3>آب طالبی <small class="ltr">CANTALOUPE</small></h3>
         <p>طالبی رسیده و معطر؛ نرم، خوش‌عطر و شیرین به‌طور طبیعی.</p>
       </article>
       <article class="item reveal" data-c="juice" style="--d:0s">
-        <div class="tile"><span class="cat">نوشیدنی تازه</span><img loading="lazy" decoding="async" width="900" height="774" src="https://images.unsplash.com/photo-1623065422902-30a2d299bbe4?auto=format&fit=crop&w=900&q=75" alt="لیوان اسموتی انبه کنار انبه"></div>
+        <div class="tile"><span class="cat">نوشیدنی تازه</span><img loading="eager" decoding="async" width="900" height="774" src="https://images.deliveryhero.io/image/fd-ph/LH/ko5u-listing.jpg" alt="لیوان اسموتی انبه کنار انبه"></div>
         <h3>آب انبه <small class="ltr">MANGO</small></h3>
         <p>انبه‌ی رسیده و کرمی؛ غلیظ، شیرین و استوایی.</p>
       </article>
@@ -508,7 +509,7 @@ footer{background:#040815;color:var(--muted);padding:1.8rem 0 2.2rem;font-size:.
   }));
 
   /* if a photo fails to load, hide it so the gradient fallback shows */
-  $$('.tile img').forEach(img => img.addEventListener('error', () => { img.style.display = 'none'; }));
+  $$('.tile img').forEach(img => img.addEventListener('error', () => { img.style.opacity = '0'; img.parentElement.classList.add('image-fallback'); }));
 
   /* open / closed (Iran time; Sat–Thu 07:00–22:00) */
   try {
